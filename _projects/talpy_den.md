@@ -55,6 +55,10 @@ It also opens as a wide editor tab:
 
 The extension used to have its own repository, [talpy-den-vscode](https://github.com/wzaielamri/talpy-den-vscode) (first called claude-status-vscode). That one is archived now: the extension lives in [talpy-den/vscode](https://github.com/wzaielamri/talpy-den/tree/main/vscode), and it is now on the [Marketplace](https://marketplace.visualstudio.com/items?itemName=wzaielamri.talpy-den).
 
+## On my desk
+
+[Talpy Den Display](/projects/talpy_den_display/) shows the same chats and plan usage on a 4.3" touch screen next to my keyboard, with the time and the weather. My PC sends it the chats over USB from a small file Talpy Den writes whenever a chat changes.
+
 ## Stack
 
 - **QML / KDE Plasma 6**: the panel widget and popup

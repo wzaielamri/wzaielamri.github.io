@@ -46,12 +46,13 @@ Feel free to reach out if you are interested in collaborating or discussing any 
 
 <p><a class="see-all" href="/publications/">See all publications <span aria-hidden="true">→</span></a></p>
 
-## Projects
+## Recent Projects
 
+{% comment %}The two newest of each type: `order:` puts the newest first within its group.{% endcomment %}
 <div class="card-grid card-grid--wide">
-{% assign projects = site.projects | sort: "order" %}{% assign research = projects | where: "project_type", "research_project" %}{% assign personal = projects | where: "project_type", "personal_project" %}{% for post in personal %}
+{% assign projects = site.projects | sort: "order" %}{% assign research = projects | where: "project_type", "research_project" %}{% assign personal = projects | where: "project_type", "personal_project" %}{% for post in personal limit:2 %}
   {% include archive-card.html %}
-{% endfor %}{% for post in research %}
+{% endfor %}{% for post in research limit:2 %}
   {% include archive-card.html %}
 {% endfor %}
 </div>

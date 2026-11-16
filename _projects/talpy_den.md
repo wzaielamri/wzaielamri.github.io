@@ -57,7 +57,7 @@ The extension used to have its own repository, [talpy-den-vscode](https://github
 
 ## On my desk
 
-[Talpy Den Display](/projects/talpy_den_display/) shows the same chats and plan usage on a 4.3" touch screen next to my keyboard, with the time and the weather. My PC sends it the chats over USB from a small file Talpy Den writes whenever a chat changes.
+[Talpy Den Display](/projects/talpy_den_display/) shows the same chats and plan usage on a 4.3" touch screen next to my keyboard, with the time and the weather, and Talpy acting them out. My PC sends it the chats over USB from a small file Talpy Den writes whenever a chat changes.
 
 ## Stack
 

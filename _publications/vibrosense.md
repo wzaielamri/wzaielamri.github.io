@@ -5,16 +5,17 @@ permalink: /publication/vibrosense
 excerpt: 'Topics: Tactile Sensing, Vibro-Acoustic Sensing, Contact Localization, Deep Learning.'
 date: 2026-11-28
 venue: 'Robotics and Autonomous Systems Journal'
-paperurl: 'https://arxiv.org/abs/2601.20555'  # arXiv until the ScienceDirect page is out; then put that link here and this one under arxiv:
+paperurl: 'https://www.sciencedirect.com/science/article/pii/S0921889026005439'
 pub_type: 'full_paper'
-venue_short: 'RAS 2026'
+venue_short: 'RAS 2027'
 code: 'https://github.com/wzaielamri/vibrosense'
 dataset: 'https://huggingface.co/datasets/wzaielamri/vibrosense'
 pdf: '/assets/paper_files/vibrosense_zaielamri.pdf'
+arxiv: 'https://arxiv.org/abs/2601.20555'
 topics: ['Tactile Sensing', 'Vibro-Acoustic Sensing', 'Contact Localization', 'Deep Learning']
 header:
   teaser: 'teasers/vibrosense.jpg'
-citation: '<b>Wadhah Zai El Amri</b>, Nicolás Navarro-Guerrero (2026). &quot;Vibro-Sense: Robust Vibration-based Impulse Response Localization and Trajectory Tracking for Robotic Hands.&quot; <i>Robotics and Autonomous Systems, 2026 (accepted)</i>.'
+citation: '<b>Wadhah Zai El Amri</b>, Nicolás Navarro-Guerrero (2027). &quot;Vibro-Sense: Robust Vibration-based Impulse Response Localization and Trajectory Tracking for Robotic Hands.&quot; <i>Robotics and Autonomous Systems, Volume 208, 2027, 105871, ISSN 0921-8890, 10.1016/j.robot.2026.105871</i>.'
 ---
 
 ## Abstract
@@ -61,14 +62,15 @@ Data collection. The automated procedure used to record the trajectory-tracking 
 {% raw %}
 ```bibtex
 @article{ZaiElAmri2026VibroSense,
-  author  = {{Zai El Amri}, Wadhah and {Navarro-Guerrero}, Nicol{\'a}s},
-  title   = {Vibro-Sense: Robust Vibration-based Impulse Response Localization and Trajectory Tracking for Robotic Hands},
-  journal = {Robotics and Autonomous Systems},
-  year    = {2026},
-  note    = {Accepted},
-  eprint  = {2601.20555},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.RO},
+title = {{Vibro-Sense}: Robust vibration-based impulse response localization and trajectory tracking for robotic hands},
+journal = {Robotics and Autonomous Systems},
+volume = {208},
+pages = {105871},
+year = {2027},
+issn = {0921-8890},
+doi = {10.1016/j.robot.2026.105871},
+url = {https://www.sciencedirect.com/science/article/pii/S0921889026005439},
+author = {{Zai El Amri}, Wadhah and {Navarro-Guerrero}, Nicol{\'a}s}
 }
 ```
 {% endraw %}

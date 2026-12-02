@@ -9,6 +9,7 @@ paperurl: 'https://link.springer.com/article/10.1007/s00521-021-06753-6'
 pub_type: 'full_paper'
 venue_short: 'Neural Comput. Appl. 2022'
 pdf: '/assets/paper_files/osta_zaielamri.pdf'
+open_access: 'CC BY 4.0'
 topics: ['Machine Learning', 'Deep Learning', 'Image Processing']
 header:
   teaser: 'teasers/osta.jpg'

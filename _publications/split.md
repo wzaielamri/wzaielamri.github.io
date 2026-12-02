@@ -14,6 +14,7 @@ checkpoints: 'https://huggingface.co/wzaielamri/split_framework-checkpoints'
 dataset_pending: true  # private on Hugging Face for now; delete this line once it's public
 pdf: '/assets/paper_files/split_zaielamri.pdf'
 arxiv: 'https://arxiv.org/abs/2604.24449'
+open_access: 'CC BY 4.0'
 topics: ['Tactile Sensing', 'Real2Sim', 'Robotic Perception', 'Image-Based Tactile Sensors']
 header:
   teaser: 'teasers/split.jpg'

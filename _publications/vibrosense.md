@@ -12,6 +12,7 @@ code: 'https://github.com/wzaielamri/vibrosense'
 dataset: 'https://huggingface.co/datasets/wzaielamri/vibrosense'
 pdf: '/assets/paper_files/vibrosense_zaielamri.pdf'
 arxiv: 'https://arxiv.org/abs/2601.20555'
+open_access: 'CC BY 4.0'
 topics: ['Tactile Sensing', 'Vibro-Acoustic Sensing', 'Contact Localization', 'Deep Learning']
 header:
   teaser: 'teasers/vibrosense.jpg'

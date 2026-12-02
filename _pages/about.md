@@ -28,7 +28,7 @@ Feel free to reach out if you are interested in collaborating or discussing any 
 
 <div class="news" markdown="1">
 
-- **Nov 2026** Paper accepted to *Elsevier Robotics and Autonomous Systems (Q1)*: [Vibro-Sense: Robust Vibration-based Impulse Response Localization and Trajectory Tracking for Robotic Hands](/publication/vibrosense)
+- **Nov 2026** Paper published in *Elsevier Robotics and Autonomous Systems (Q1)*: [Vibro-Sense: Robust Vibration-based Impulse Response Localization and Trajectory Tracking for Robotic Hands](/publication/vibrosense)
 - **Jul 2026** Paper published in *Springer Journal of Intelligent &amp; Robotic Systems (Q1)*: [Do Robots Really Need Anthropomorphic Hands? A Comparison of Human and Robotic Hands](/publication/robotic_hand)
 - **Jun 2026** Two Extended Abstracts accepted to *the International Joint Conference on Artificial Intelligence (IJCAI)* Workshop: [AI-Based Humanoid Robot Design and Control Through the Lens of HRI, Evolution, and Biomechanics](https://hominoid-robot.dfki-bremen.de)
 - **Apr 2026** Paper published in *Elsevier Robotics and Autonomous Systems (Q1)*: [SPLIT: Separating Physical-Contact via Latent Arithmetic in Image-Based Tactile Sensors](/publication/split)

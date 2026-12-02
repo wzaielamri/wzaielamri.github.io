@@ -4,7 +4,7 @@ collection: publications
 permalink: /publication/split
 excerpt: 'Topics: Tactile Sensing, Real2Sim, Robotic Perception, Image-Based Tactile Sensors.'
 date: 2026-04-27
-venue: 'Robotics and Autonomous Systems Journal'
+venue: 'Robotics and Autonomous Systems'
 paperurl: 'https://www.sciencedirect.com/science/article/pii/S0921889026001715'
 pub_type: 'full_paper'
 venue_short: 'RAS 2026'
@@ -18,7 +18,7 @@ open_access: 'CC BY 4.0'
 topics: ['Tactile Sensing', 'Real2Sim', 'Robotic Perception', 'Image-Based Tactile Sensors']
 header:
   teaser: 'teasers/split.jpg'
-citation: '<b>Wadhah Zai El Amri</b>, Nicolás Navarro-Guerrero (2026). &quot;SPLIT: Separating Physical-Contact via Latent Arithmetic in Image-Based Tactile Sensors.&quot; <i>Robotics and Autonomous Systems, Volume 203, 2026, ISSN 0921-8890, 10.1016/j.robot.2026.105498</i>.'
+citation: '<b>Wadhah Zai El Amri</b>, Nicolás Navarro-Guerrero (2026). &quot;SPLIT: Separating physical-contact via latent arithmetic in image-based tactile sensors.&quot; <i>Robotics and Autonomous Systems</i>, 203, Article 105498. https://doi.org/10.1016/j.robot.2026.105498'
 ---
 
 ## Abstract
@@ -99,15 +99,17 @@ This video demonstrates real-time inference using the SPLIT framework. The live 
 {% raw %}
 ```bibtex
 @article{ZaiElAmri2026SPLIT,
-title = {SPLIT: Separating physical-contact via latent arithmetic in image-based tactile sensors},
-journal = {Robotics and Autonomous Systems},
-volume = {203},
-pages = {105498},
-year = {2026},
-issn = {0921-8890},
-doi = {10.1016/j.robot.2026.105498},
-url = {https://www.sciencedirect.com/science/article/pii/S0921889026001715},
-author = {{Zai El Amri}, Wadhah and {Navarro-Guerrero}, Nicol{\'a}s}
+  author        = {{Zai El Amri}, Wadhah and {Navarro-Guerrero}, Nicol{\'a}s},
+  title         = {{SPLIT}: Separating physical-contact via latent arithmetic in image-based tactile sensors},
+  journal       = {Robotics and Autonomous Systems},
+  volume        = {203},
+  pages         = {105498},
+  year          = {2026},
+  publisher     = {Elsevier},
+  doi           = {10.1016/j.robot.2026.105498},
+  eprint        = {2604.24449},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
 }
 ```
 {% endraw %}

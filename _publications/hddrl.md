@@ -4,7 +4,7 @@ collection: publications
 permalink: /publication/hddrl
 excerpt: 'Topics: Machine Learning, Deep Reinforcement Learning, Motor Control.'
 date: 2022-09-21
-venue: 'The 8th International Conference on Machine Learning, Optimization, and Data Science'
+venue: 'International Conference on Machine Learning, Optimization, and Data Science (LOD), Certosa di Pontignano, Italy'
 paperurl: 'https://link.springer.com/chapter/10.1007/978-3-031-25891-6_20'
 pub_type: 'full_paper'
 venue_short: 'LOD 2022'
@@ -13,7 +13,7 @@ pdf: '/assets/paper_files/hddrl_zaielamri.pdf'
 topics: ['Machine Learning', 'Deep Reinforcement Learning', 'Motor Control']
 header:
   teaser: 'teasers/hddrl.jpg'
-citation: '<b>Wadhah Zai El Amri</b>, Luca Hermes, Malte Schilling (2022). &quot;Hierarchical Decentralized Deep Reinforcement Learning Architecture for a Simulated Four-Legged Agent.&quot; <i>In: Nicosia, G., et al. Machine Learning, Optimization, and Data Science. LOD 2022. Lecture Notes in Computer Science, vol 13811. Springer, Cham. https://doi.org/10.1007/978-3-031-25891-6_20</i>.'
+citation: '<b>Wadhah Zai El Amri</b>, Luca Hermes, Malte Schilling (2023). &quot;Hierarchical Decentralized Deep Reinforcement Learning Architecture for a Simulated Four-Legged Agent.&quot; In <i>Machine Learning, Optimization, and Data Science</i>, Lecture Notes in Computer Science, vol. 13811, Certosa di Pontignano, Italy, pp. 265–280. https://doi.org/10.1007/978-3-031-25891-6_20'
 ---
 
 ## Abstract
@@ -30,12 +30,17 @@ Legged locomotion is widespread in nature and has inspired the design of current
 
 {% raw %}
 ```bibtex
-@InProceedings{ZaiElAmri2022HDDRL,
-  author    = {{Zai El Amri}, Wadhah and Hermes, Luca and Schilling, Malte},
-  title     = {Hierarchical Decentralized Deep Reinforcement Learning Architecture for a Simulated Four-Legged Agent},
-  booktitle = {Proceedings of the 8th International Online \& Onsite Conference on Machine Learning, Optimization, and Data Science (LOD)},
-  year      = {2022},
-  doi       = {10.1007/978-3-031-25891-6_20},
+@inproceedings{ZaiElAmri2023HDDRL,
+  author        = {{Zai El Amri}, Wadhah and Hermes, Luca and Schilling, Malte},
+  title         = {Hierarchical Decentralized Deep Reinforcement Learning Architecture for a Simulated Four-Legged Agent},
+  booktitle     = {Machine Learning, Optimization, and Data Science},
+  series        = {Lecture Notes in Computer Science},
+  volume        = {13811},
+  pages         = {265--280},
+  year          = {2023},
+  publisher     = {Springer},
+  address       = {Certosa di Pontignano, Italy},
+  doi           = {10.1007/978-3-031-25891-6_20},
 }
 ```
 {% endraw %}

@@ -4,7 +4,7 @@ collection: publications
 permalink: /publication/transferTactileExtAbstract
 excerpt: 'Topics: BioTac, DIGIT, Tactile sensors, Transfer learning.'
 date: 2024-09-23
-venue: '40th Anniversary of the IEEE Conference on Robotics and Automation (ICRA@40)'
+venue: '40th Anniversary of the IEEE Conference on Robotics and Automation (ICRA@40), Rotterdam, The Netherlands'
 paperurl: 'https://arxiv.org/abs/2410.14310'
 pub_type: 'extended_abstract'
 venue_short: 'ICRA@40 2024'
@@ -12,7 +12,7 @@ pdf: '/assets/paper_files/transferTactileExtAbstract_zaielamri.pdf'
 topics: ['BioTac', 'DIGIT', 'Tactile sensors', 'Transfer learning']
 header:
   teaser: 'teasers/transferTactileExtAbstract.jpg'
-citation: '<b>Wadhah Zai El Amri</b>, Malte Kuhlmann, and Nicolás Navarro-Guerrero (2024). &quot;Transferring Tactile Data Across Sensors.&quot; <i>in 40th Anniversary of the IEEE Conference on Robotics and Automation (ICRA@40), Rotterdam, The Netherlands, Sept. 2024, pp. 1540–1542</i>.'
+citation: '<b>Wadhah Zai El Amri</b>, Malte Kuhlmann, Nicolás Navarro-Guerrero (2024). &quot;Transferring Tactile Data Across Sensors.&quot; In <i>40th Anniversary of the IEEE Conference on Robotics and Automation (ICRA@40)</i>, Rotterdam, The Netherlands, pp. 1540–1542. arXiv:2410.14310'
 ---
 
 ## Abstract
@@ -24,13 +24,15 @@ Tactile perception is essential for human interaction with the environment and i
 {% raw %}
 ```bibtex
 @inproceedings{ZaiElAmri2024Transferring,
-  title = {Transferring Tactile Data Across Sensors},
-  booktitle = {40th Anniversary of the IEEE Conference on Robotics and Automation (ICRA@40)},
-  author = {{Zai El Amri}, Wadhah and Kuhlmann, Malte and {Navarro-Guerrero}, Nicol{\'a}s},
-  year = {2024},
-  month = sep,
-  pages = {1540--1542},
-  address = {Rotterdam, The Netherlands},
+  author        = {{Zai El Amri}, Wadhah and Kuhlmann, Malte and {Navarro-Guerrero}, Nicol{\'a}s},
+  title         = {Transferring Tactile Data Across Sensors},
+  booktitle     = {40th Anniversary of the IEEE Conference on Robotics and Automation (ICRA@40)},
+  pages         = {1540--1542},
+  year          = {2024},
+  address       = {Rotterdam, The Netherlands},
+  eprint        = {2410.14310},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
 }
 ```
 {% endraw %}

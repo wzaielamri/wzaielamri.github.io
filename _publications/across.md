@@ -4,17 +4,18 @@ collection: publications
 permalink: /publication/across
 excerpt: 'Topics: BioTac, DIGIT, Tactile sensors, Transfer learning.'
 date: 2025-05-19
-venue: 'IEEE International Conference on Robotics and Automation (ICRA) 2025, Atlanta, USA'
-paperurl: 'https://arxiv.org/abs/2411.08533'
+venue: 'IEEE International Conference on Robotics and Automation (ICRA), Atlanta, GA, USA'
+paperurl: 'https://doi.org/10.1109/ICRA55743.2025.11127851'
 pub_type: 'full_paper'
 venue_short: 'ICRA 2025'
 code: 'https://github.com/wzaielamri/across_framework'
 dataset: 'https://huggingface.co/datasets/wzaielamri/across_framework'
 pdf: '/assets/paper_files/across_zaielamri.pdf'
+arxiv: 'https://arxiv.org/abs/2411.08533'
 topics: ['BioTac', 'DIGIT', 'Tactile sensors', 'Transfer learning']
 header:
   teaser: 'teasers/across.jpg'
-citation: '<b>Wadhah Zai El Amri</b>, Malte Kuhlmann, Nicolás Navarro-Guerrero (2025). &quot;ACROSS: A Deformation-Based Cross-Modal Representation for Robotic Tactile Perception.&quot; <i>IEEE International Conference on Robotics and Automation (ICRA), Atlanta, USA, 2025</i>.'
+citation: '<b>Wadhah Zai El Amri</b>, Malte Kuhlmann, Nicolás Navarro-Guerrero (2025). &quot;ACROSS: A Deformation-Based Cross-Modal Representation for Robotic Tactile Perception.&quot; In <i>2025 IEEE International Conference on Robotics and Automation (ICRA)</i>, Atlanta, GA, USA, pp. 5836–5842. https://doi.org/10.1109/ICRA55743.2025.11127851'
 ---
 
 ## Abstract
@@ -66,11 +67,18 @@ The following video demonstrates the pipeline in action, showing the BioTac sens
 
 {% raw %}
 ```bibtex
-@InProceedings{ZaiElAmri2025ACROSS,
-  author = {{Zai El Amri}, Wadhah and Kuhlmann, Malte and {Navarro-Guerrero}, Nicol{\'a}s},
-  title = {ACROSS: A Deformation-Based Cross-Modal Representation for Robotic Tactile Perception},
-  booktitle = {IEEE International Conference on Robotics and Automation (ICRA)},
-  year={2025},
+@inproceedings{ZaiElAmri2025ACROSS,
+  author        = {{Zai El Amri}, Wadhah and Kuhlmann, Malte and {Navarro-Guerrero}, Nicol{\'a}s},
+  title         = {{ACROSS}: A Deformation-Based Cross-Modal Representation for Robotic Tactile Perception},
+  booktitle     = {2025 IEEE International Conference on Robotics and Automation (ICRA)},
+  pages         = {5836--5842},
+  year          = {2025},
+  publisher     = {IEEE},
+  address       = {Atlanta, GA, USA},
+  doi           = {10.1109/ICRA55743.2025.11127851},
+  eprint        = {2411.08533},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
 }
 ```
 {% endraw %}

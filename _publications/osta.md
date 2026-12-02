@@ -4,7 +4,7 @@ collection: publications
 permalink: /publication/osta
 excerpt: 'Topics: Machine Learning, Deep Learning, Image Processing.'
 date: 2022-04-01
-venue: 'Neural Computing and Applications, 34, 6067–6083'
+venue: 'Neural Computing and Applications'
 paperurl: 'https://link.springer.com/article/10.1007/s00521-021-06753-6'
 pub_type: 'full_paper'
 venue_short: 'Neural Comput. Appl. 2022'
@@ -13,7 +13,7 @@ open_access: 'CC BY 4.0'
 topics: ['Machine Learning', 'Deep Learning', 'Image Processing']
 header:
   teaser: 'teasers/osta.jpg'
-citation: '<b>Wadhah Zai El Amri</b>, Felix Reinhart, Wolfram Schenck (2022). &quot;Open Set Task Augmentation Facilitates Generalization of Deep Neural Networks Trained on Small Data Sets.&quot; <i>Neural Computing and Applications, 34, 6067–6083</i>.'
+citation: '<b>Wadhah Zai El Amri</b>, Felix Reinhart, Wolfram Schenck (2022). &quot;Open set task augmentation facilitates generalization of deep neural networks trained on small data sets.&quot; <i>Neural Computing and Applications</i>, 34(8), 6067–6083. https://doi.org/10.1007/s00521-021-06753-6'
 ---
 
 ## Abstract
@@ -23,14 +23,16 @@ Many application scenarios for image recognition require learning of deep networ
 
 {% raw %}
 ```bibtex
-@article{ZaiElAmri2021OSTA,
-  author  = {{Zai El Amri}, Wadhah and Reinhart, Felix and Schenck, Wolfram},
-  title   = {Open set task augmentation facilitates generalization of deep neural networks trained on small data sets},
-  journal = {Neural Computing and Applications},
-  year    = {2022},
-  volume  = {34},
-  pages   = {6067--6083},
-  doi     = {10.1007/s00521-021-06753-6}
+@article{ZaiElAmri2022OSTA,
+  author        = {{Zai El Amri}, Wadhah and Reinhart, Felix and Schenck, Wolfram},
+  title         = {Open set task augmentation facilitates generalization of deep neural networks trained on small data sets},
+  journal       = {Neural Computing and Applications},
+  volume        = {34},
+  number        = {8},
+  pages         = {6067--6083},
+  year          = {2022},
+  publisher     = {Springer},
+  doi           = {10.1007/s00521-021-06753-6},
 }
 ```
 {% endraw %}

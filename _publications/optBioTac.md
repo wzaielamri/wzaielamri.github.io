@@ -4,7 +4,7 @@ collection: publications
 permalink: /publication/optBioTac
 excerpt: 'Topics: BioTac, XGBoost, Transformer, Tactile Perception.'
 date: 2024-06-30
-venue: 'International Joint Conference on Neural Network (IJCNN) 2024, Yokohama, Japan.'
+venue: 'International Joint Conference on Neural Networks (IJCNN), Yokohama, Japan'
 paperurl: 'https://ieeexplore.ieee.org/document/10650656'
 pub_type: 'full_paper'
 venue_short: 'IJCNN 2024'
@@ -13,7 +13,7 @@ pdf: '/assets/paper_files/optBioTac_zaielamri.pdf'
 topics: ['BioTac', 'XGBoost', 'Transformer', 'Tactile Perception']
 header:
   teaser: 'teasers/optBioTac.jpg'
-citation: '<b>Wadhah Zai El Amri</b>, Nicolás Navarro-Guerrero (2024). &quot;Optimizing BioTac Simulation for Realistic Tactile Perception.&quot; <i>International Joint Conference on Neural Networks (IJCNN), Yokohama, Japan, 2024, pp. 1-8, doi: 10.1109/IJCNN60899.2024.10650656</i>.'
+citation: '<b>Wadhah Zai El Amri</b>, Nicolás Navarro-Guerrero (2024). &quot;Optimizing BioTac Simulation for Realistic Tactile Perception.&quot; In <i>2024 International Joint Conference on Neural Networks (IJCNN)</i>, Yokohama, Japan, pp. 1–8. https://doi.org/10.1109/IJCNN60899.2024.10650656'
 ---
 
 ## Abstract
@@ -31,13 +31,14 @@ Tactile sensing presents a promising opportunity for enhancing the interaction c
 {% raw %}
 ```bibtex
 @inproceedings{ZaiElAmri2024Optimizing,
-  title = {Optimizing {{BioTac Simulation}} for {{Realistic Tactile Perception}}},
-  booktitle = {International {{Joint Conference}} on {{Neural Networks}} ({{IJCNN}})},
-  author = {{Zai El Amri}, Wadhah and {Navarro-Guerrero}, Nicol{\'a}s},
-  year = {2024},
-  publisher = {IEEE},
-  address = {Yokohama, Japan},
-  annotation = {https://github.com/wzaielamri/Optimizing\_BioTac\_Simulation}
+  author        = {{Zai El Amri}, Wadhah and {Navarro-Guerrero}, Nicol{\'a}s},
+  title         = {Optimizing {BioTac} Simulation for Realistic Tactile Perception},
+  booktitle     = {2024 International Joint Conference on Neural Networks (IJCNN)},
+  pages         = {1--8},
+  year          = {2024},
+  publisher     = {IEEE},
+  address       = {Yokohama, Japan},
+  doi           = {10.1109/IJCNN60899.2024.10650656},
 }
 ```
 {% endraw %}

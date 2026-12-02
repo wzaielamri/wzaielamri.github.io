@@ -4,7 +4,7 @@ collection: publications
 permalink: /publication/robotic_hand
 excerpt: 'Topics: Robotics Hands, Grippers, Smart Prosthetics, Manipulation, Grasping.'
 date: 2026-07-20
-venue: 'Springer Journal of Intelligent &amp; Robotic Systems, 112, 73'
+venue: 'Journal of Intelligent &amp; Robotic Systems'
 paperurl: 'https://doi.org/10.1007/s10846-026-02431-8'
 pub_type: 'full_paper'
 venue_short: 'JIRS 2026'
@@ -16,7 +16,7 @@ topics: ['Robotics Hands', 'Grippers', 'Smart Prosthetics', 'Manipulation', 'Gra
 author_note: 'Alexander Fabisch and Wadhah Zai El Amri contributed equally to this work. Wadhah Zai El Amri is the corresponding author.'
 header:
   teaser: 'teasers/robotic_hand.jpg'
-citation: 'Alexander Fabisch, <b>Wadhah Zai El Amri</b>, Chandandeep Singh, Nicolás Navarro-Guerrero (2026). &quot;Do Robots Really Need Anthropomorphic Hands? A Comparison of Human and Robotic Hands.&quot; <i>Springer Journal of Intelligent &amp; Robotic Systems, 112, 73</i>.'
+citation: 'Alexander Fabisch, <b>Wadhah Zai El Amri</b>, Chandandeep Singh, Nicolás Navarro-Guerrero (2026). &quot;Do Robots Really Need Anthropomorphic Hands? A Comparison of Human and Robotic Hands.&quot; <i>Journal of Intelligent &amp; Robotic Systems</i>, 112(3), Article 73. https://doi.org/10.1007/s10846-026-02431-8'
 ---
 
 ## Abstract
@@ -37,19 +37,16 @@ Although complex five-fingered hands are often considered the ultimate goal for 
 
 {% raw %}
 ```bibtex
-@Article{Fabisch2026DoRobots,
+@article{Fabisch2026DoRobots,
   author        = {Fabisch, Alexander and {Zai El Amri}, Wadhah and Singh, Chandandeep and {Navarro-Guerrero}, Nicol{\'a}s},
   title         = {Do Robots Really Need Anthropomorphic Hands? {A} Comparison of Human and Robotic Hands},
   journal       = {Journal of Intelligent \& Robotic Systems},
-  year          = {2026},
   volume        = {112},
   number        = {3},
   pages         = {73},
-  month         = jul,
-  issn          = {1573-0409},
-  doi           = {10.1007/s10846-026-02431-8},
-  url           = {https://doi.org/10.1007/s10846-026-02431-8},
+  year          = {2026},
   publisher     = {Springer},
+  doi           = {10.1007/s10846-026-02431-8},
   eprint        = {2508.05415},
   archivePrefix = {arXiv},
   primaryClass  = {cs.RO},

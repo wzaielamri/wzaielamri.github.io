@@ -4,7 +4,7 @@ collection: publications
 permalink: /publication/causalai
 excerpt: 'Topics: Causality, Artificial Intelligence, Counterfactual, Interpretability, Explainability, Robustness, Bias, Discrimination, Fairness, Privacy, Safety, Healthcare.'
 date: 2023-02-14
-venue: 'Currently under review at ACM CSUR'
+venue: 'arXiv preprint, under review at ACM Computing Surveys (CSUR)'
 paperurl: 'https://arxiv.org/abs/2302.06975'
 pub_type: 'preprint'
 venue_short: 'arXiv 2023'
@@ -13,7 +13,7 @@ pdf: '/assets/paper_files/causalai_ganguly.pdf'
 topics: ['Causality', 'Artificial Intelligence', 'Counterfactual', 'Interpretability', 'Explainability', 'Robustness', 'Bias', 'Discrimination', 'Fairness', 'Privacy', 'Safety', 'Healthcare']
 header:
   teaser: 'teasers/causalai.jpg'
-citation: 'Niloy Ganguly, Dren Fazlija, Maryam Badar, Marco Fisichella, Sandipan Sikdar, Johanna Schrader, Jonas Wallat, Koustav Rudra, Manolis Koubarakis, Gourab K. Patro, <b>Wadhah Zai El Amri</b>, and Wolfgang Nejdl (2023). &quot;A Review of the Role of Causality in Developing Trustworthy AI Systems.&quot; <i>arXiv:2302.06975</i>.'
+citation: 'Niloy Ganguly, Dren Fazlija, Maryam Badar, Marco Fisichella, Sandipan Sikdar, Johanna Schrader, Jonas Wallat, Koustav Rudra, Manolis Koubarakis, Gourab K. Patro, <b>Wadhah Zai El Amri</b>, Wolfgang Nejdl (2023). &quot;A Review of the Role of Causality in Developing Trustworthy AI Systems.&quot; <i>arXiv preprint</i>. arXiv:2302.06975'
 ---
 
 ## Abstract
@@ -30,13 +30,13 @@ State-of-the-art AI models largely lack an understanding of the cause-effect rel
 
 {% raw %}
 ```bibtex
-@misc{ganguly2023reviewrolecausalitydeveloping,
-      title={A Review of the Role of Causality in Developing Trustworthy AI Systems}, 
-      author={Niloy Ganguly and Dren Fazlija and Maryam Badar and Marco Fisichella and Sandipan Sikdar and Johanna Schrader and Jonas Wallat and Koustav Rudra and Manolis Koubarakis and Gourab K. Patro and {Zai El Amri}, Wadhah and Wolfgang Nejdl},
-      year={2023},
-      eprint={2302.06975},
-      archivePrefix={arXiv},
-      url={https://arxiv.org/abs/2302.06975}, 
+@misc{Ganguly2023Causality,
+  author        = {Ganguly, Niloy and Fazlija, Dren and Badar, Maryam and Fisichella, Marco and Sikdar, Sandipan and Schrader, Johanna and Wallat, Jonas and Rudra, Koustav and Koubarakis, Manolis and Patro, Gourab K. and {Zai El Amri}, Wadhah and Nejdl, Wolfgang},
+  title         = {A Review of the Role of Causality in Developing Trustworthy {AI} Systems},
+  year          = {2023},
+  eprint        = {2302.06975},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
 }
 ```
 {% endraw %}

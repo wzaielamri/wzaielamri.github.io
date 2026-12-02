@@ -4,7 +4,7 @@ collection: publications
 permalink: /publication/vibrosense
 excerpt: 'Topics: Tactile Sensing, Vibro-Acoustic Sensing, Contact Localization, Deep Learning.'
 date: 2026-11-28
-venue: 'Robotics and Autonomous Systems Journal'
+venue: 'Robotics and Autonomous Systems'
 paperurl: 'https://www.sciencedirect.com/science/article/pii/S0921889026005439'
 pub_type: 'full_paper'
 venue_short: 'RAS 2027'
@@ -16,7 +16,7 @@ open_access: 'CC BY 4.0'
 topics: ['Tactile Sensing', 'Vibro-Acoustic Sensing', 'Contact Localization', 'Deep Learning']
 header:
   teaser: 'teasers/vibrosense.jpg'
-citation: '<b>Wadhah Zai El Amri</b>, Nicolás Navarro-Guerrero (2027). &quot;Vibro-Sense: Robust Vibration-based Impulse Response Localization and Trajectory Tracking for Robotic Hands.&quot; <i>Robotics and Autonomous Systems, Volume 208, 2027, 105871, ISSN 0921-8890, 10.1016/j.robot.2026.105871</i>.'
+citation: '<b>Wadhah Zai El Amri</b>, Nicolás Navarro-Guerrero (2027). &quot;Vibro-Sense: Robust vibration-based impulse response localization and trajectory tracking for robotic hands.&quot; <i>Robotics and Autonomous Systems</i>, 208, Article 105871. https://doi.org/10.1016/j.robot.2026.105871'
 ---
 
 ## Abstract
@@ -62,16 +62,18 @@ Data collection. The automated procedure used to record the trajectory-tracking 
 
 {% raw %}
 ```bibtex
-@article{ZaiElAmri2026VibroSense,
-title = {{Vibro-Sense}: Robust vibration-based impulse response localization and trajectory tracking for robotic hands},
-journal = {Robotics and Autonomous Systems},
-volume = {208},
-pages = {105871},
-year = {2027},
-issn = {0921-8890},
-doi = {10.1016/j.robot.2026.105871},
-url = {https://www.sciencedirect.com/science/article/pii/S0921889026005439},
-author = {{Zai El Amri}, Wadhah and {Navarro-Guerrero}, Nicol{\'a}s}
+@article{ZaiElAmri2027VibroSense,
+  author        = {{Zai El Amri}, Wadhah and {Navarro-Guerrero}, Nicol{\'a}s},
+  title         = {{Vibro-Sense}: Robust vibration-based impulse response localization and trajectory tracking for robotic hands},
+  journal       = {Robotics and Autonomous Systems},
+  volume        = {208},
+  pages         = {105871},
+  year          = {2027},
+  publisher     = {Elsevier},
+  doi           = {10.1016/j.robot.2026.105871},
+  eprint        = {2601.20555},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
 }
 ```
 {% endraw %}

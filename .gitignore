@@ -7,3 +7,6 @@ vendor/
 node_modules/
 
 .vscode/
+
+# Claude Code local files (worktrees, settings)
+.claude/
